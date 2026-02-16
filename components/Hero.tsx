@@ -1,28 +1,28 @@
 export default function Hero() {
     return (
         <section className="relative mx-auto mt-12 max-w-6xl rounded-[36px]
-bg-[radial-gradient(circle_at_1px_1px,#e5e7eb_1px,transparent_0)]
-[background-size:20px_20px]
-bg-white p-24 text-center shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
+            bg-[radial-gradient(circle_at_1px_1px,#e5e7eb_1px,transparent_0)]
+            [background-size:20px_20px]
+            bg-white p-24 text-center shadow-[0_20px_50px_rgba(0,0,0,0.12)]">
 
             {/* Floating cards */}
             <div className="absolute left-14 top-24 -rotate-6 
-bg-[#ffef8a] px-5 py-4 rounded-xl 
-shadow-[0_10px_25px_rgba(0,0,0,0.2)]
-text-sm font-medium text-black">
+                bg-[#ffef8a] px-5 py-4 rounded-xl 
+                shadow-[0_10px_25px_rgba(0,0,0,0.2)]
+                text-sm font-medium text-black">
                 Take notes to keep<br />track of ideas
             </div>
             <div className="absolute right-20 top-28 rotate-6 
-bg-white/80 backdrop-blur-md 
-px-5 py-3 rounded-xl 
-shadow-[0_10px_30px_rgba(0,0,0,0.15)]
-text-sm text-black">
+                bg-white/80 backdrop-blur-md 
+                px-5 py-3 rounded-xl 
+                shadow-[0_10px_30px_rgba(0,0,0,0.15)]
+                text-sm text-black">
                 ⏱ Reminders
             </div>
 
             {/* Center icon */}
             <div className="mx-auto mb-8 w-16 h-16 rounded-2xl 
-bg-gray-100 shadow-inner flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.2)]" >
+                                    bg-gray-100 shadow-inner flex items-center justify-center shadow-[0_10px_25px_rgba(0,0,0,0.2)]" >
                 <div className="grid grid-cols-2 gap-1">
                     <span className="w-2 h-2 bg-blue-500 rounded-full" />
                     <span className="w-2 h-2 bg-black rounded-full" />
@@ -45,15 +45,15 @@ bg-gray-100 shadow-inner flex items-center justify-center shadow-[0_10px_25px_rg
             </p>
 
             <button className="mt-10 bg-blue-600 hover:bg-blue-700 
-transition text-white px-8 py-3 rounded-xl 
-shadow-lg font-medium">
+                transition text-white px-8 py-3 rounded-xl 
+                shadow-lg font-medium">
                 Get free demo
             </button>
 
             {/* Bottom Right – Integrations */}
             <div className="absolute bottom-16 right-20 
-bg-white rounded-2xl p-5 
-shadow-[0_15px_40px_rgba(0,0,0,0.18)]">
+                    bg-white rounded-2xl p-5 
+                    shadow-[0_15px_40px_rgba(0,0,0,0.18)]">
                 <p className="text-sm font-medium mb-3">100+ integrations</p>
 
                 <div className="flex gap-3">
@@ -65,8 +65,8 @@ shadow-[0_15px_40px_rgba(0,0,0,0.18)]">
 
             {/* Bottom Left – Tasks */}
             <div className="absolute bottom-20 left-20 
-bg-white rounded-2xl p-5 w-60
-shadow-[0_15px_40px_rgba(0,0,0,0.18)]">
+                        bg-white rounded-2xl p-5 w-60
+                        shadow-[0_15px_40px_rgba(0,0,0,0.18)]">
 
                 <p className="text-sm font-semibold mb-3">
                     Today’s tasks
